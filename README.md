@@ -15,3 +15,18 @@ This is a portfolio showcase. The source code and Unity project files are not in
 ## Gameplay
 
 [Download gameplay video (MP4, 42 seconds)](https://github.com/david-daveee/The-Lighthouse-Showcase/raw/refs/heads/main/The-Lighthouse-gameplay.mp4)
+## Screenshots
+
+![Bridge](Screenshot%202026-12-22%20134256.png)
+
+![Under the bridge](Screenshot%202026-12-22%20134329.png)
+
+![Pier and boat](Screenshot%202026-12-22%20134404.png)
+
+![Opening the door](Screenshot%202026-12-22%20134513.png)
+
+![Radio](Screenshot%202026-12-22%20134633.png)
+
+![Using the radio](Screenshot%202026-12-22%20134636.png)
+
+![Radio dialogue](Screenshot%202026-12-22%20134642.png)
