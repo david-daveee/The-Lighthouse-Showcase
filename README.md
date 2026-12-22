@@ -7,6 +7,12 @@ A first-person game in development using Unity 6 and C#. Set around a lighthouse
 - Developer: David Nalivkin
 - Status: In development
 - Technology: Unity 6 and C#
+## Gameplay highlights
+
+- First-person exploration of a coastal lighthouse setting
+- Environmental interactions, including doors and a radio
+- On-screen objectives and dialogue
+
 ## About this repository
 
 This is a portfolio showcase. The source code and Unity project files are not included.
