@@ -23,6 +23,8 @@ This is a portfolio showcase. The source code and Unity project files are not in
 [Download gameplay video (MP4, 42 seconds)](https://github.com/david-daveee/The-Lighthouse-Showcase/raw/refs/heads/main/The-Lighthouse-gameplay.mp4)
 ## Screenshots
 
+![Main menu](Screenshot%202026-12-22%20135413.png)
+
 ![Bridge](Screenshot%202026-12-22%20134256.png)
 
 ![Under the bridge](Screenshot%202026-12-22%20134329.png)
